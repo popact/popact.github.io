@@ -13,10 +13,10 @@
       "size": 69212
     },
     "popactrepo": {
-      "version": "0.9.0",
-      "url": "https://github.com/popact/popact.github.io/releases/download/popactrepo-v0.9.0/PopActREPO-0.9.0.zip",
-      "sha256": "2491a8c586a44eca0a68cb4a5a3789a2397425783e8ce05047486085907226e8",
-      "size": 66301
+      "version": "0.10.0",
+      "url": "https://github.com/popact/popact.github.io/releases/download/popactrepo-v0.10.0/PopActREPO-0.10.0.zip",
+      "sha256": "c77432824105a7ce5cdf61a504ee02e1e2db75709dd600cdb29fefe7a5beb425",
+      "size": 69656
     },
     "popactgoose": {
       "version": "0.1.5",
